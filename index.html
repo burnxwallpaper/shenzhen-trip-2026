@@ -124,9 +124,10 @@ footer{text-align:center;color:var(--sub);font-size:12.5px;padding:24px}
 @media(min-width:760px){.tt-row{grid-template-columns:5.2em minmax(0,1fr);padding:11px 14px}.tt-clock{font-size:15px}.tt-body b{font-size:15.5px}.tt-body p{font-size:14px}}
 </style></head><body>
 <div class="modes" role="navigation" aria-label="顯示模式">
-<div class="mtl" role="tablist" aria-label="總覽同時間">
+<div class="mtl" role="tablist" aria-label="總覽、時間同預算">
 <button type="button" role="tab" id="tab-overview" aria-controls="mode-overview" aria-selected="true" tabindex="0">總覽</button>
 <button type="button" role="tab" id="tab-timetable" aria-controls="mode-timetable" aria-selected="false" tabindex="-1">時間</button>
+<button type="button" role="tab" id="tab-budget" aria-controls="mode-budget" aria-selected="false" tabindex="-1">預算</button>
 </div></div>
 
 <div class="modepanel" id="mode-overview" role="tabpanel" aria-labelledby="tab-overview">
@@ -310,15 +311,6 @@ footer{text-align:center;color:var(--sub);font-size:12.5px;padding:24px}
 <div class="phgap"><b>相片缺口：</b>以下景點暫時搵唔到「冬季＋拍攝日期 2022 年起」」而且有可靠拍攝日期嘅可重用相片：富良野滑雪場冬景（2022 年起可重用冬相）。唔會用舊相或非冬季相頂替。</div>
 </section>
 
-<section id="budget">
-<h2>💰 每人預算（HK$）</h2>
-<p class="lead">¥1 ≈ HK$0.0491（2026 年 11 月 15 日中間價，出發前會變）。國泰機票價錢未提供，所以未列入。大倉山套票同海洋公園門票用官方價再換算。租車按已訂嘅 JSTYLE × SUZUKI 費用計，4 人攤分一部車。現場加購 ETC、HEP、汽油、富良野課程／纜券／租借、酒店同旅遊保險未列入。</p>
-<p>而家列出嘅每人小計係大倉山套票、尼克斯海洋公園門票同租車，約 <b>HK$1,496</b>；國泰機票價錢未提供、未列入。</p>
-<div class="tw"><table><thead><tr><th>項目</th><th>說明</th><th>每人</th></tr></thead><tbody><tr><td>國泰航空來回（CX584／CX587）</td><td>價錢未提供</td><td class="n">待補</td></tr><tr><td>大倉山跳台套票</td><td>官方套票（觀景纜車來回＋札幌奧運博物館），高中生以上 ¥1,370（分開買通常合共 ¥1,670；約 HK$67／人）。普通車免費泊車 113 個位，比賽或活動日可能暫停</td><td class="n">67</td></tr><tr><td>登別尼克斯海洋公園門票</td><td>官方定價，含稅；中學生以上 ¥3,200（約 HK$157／人）。停車場 ¥500／架，以一部車計，唔係每人分帳</td><td class="n">157</td></tr><tr><td>租車（JSTYLE × SUZUKI）</td><td>HWB 等級 7 人座油電車，1/17 17:30 取車至 1/24 17:00 還車，7 日。4 人攤分一部車 ¥103,600，每人 ¥25,900，約 HK$1,272／人。已包消費稅、豪華安心險同 NOC；未計現場加購 ETC、HEP、油費同泊車</td><td class="n">1,272</td></tr><tr class="tot"><td>已列項目合計／每人</td><td>大倉山套票約 HK$67＋尼克斯海洋公園門票約 HK$157＋租車約 HK$1,272；國泰機票價錢未提供、未列入。酒店、現場加購 ETC／HEP、汽油、富良野課程／纜券／租借同旅遊保險未列入；停車場 ¥500／架另計</td><td class="n">≈ HK$1,496</td></tr></tbody></table></div>
-
-<div class="phgap"><b>相片缺口：</b>以下景點暫時搵唔到「冬季＋拍攝日期 2022 年起」」而且有可靠拍攝日期嘅可重用相片：大倉山跳台 2022 年起冬相、尼克斯海洋公園 2022 年起冬相、富良野雪場 2022 年起冬相。唔會用舊相或非冬季相頂替。</div>
-</section>
-
 <section id="tips">
 <h2>💡 貼士</h2>
 <ul>
@@ -364,6 +356,19 @@ footer{text-align:center;color:var(--sub);font-size:12.5px;padding:24px}
 </main>
 </div>
 
+<div class="modepanel" id="mode-budget" role="tabpanel" aria-labelledby="tab-budget" hidden>
+<main>
+<section id="budget">
+<h2>💰 每人預算（HK$）</h2>
+<p class="lead">¥1 ≈ HK$0.0491（2026 年 11 月 15 日中間價，出發前會變）。國泰機票價錢未提供，所以未列入。大倉山套票同海洋公園門票用官方價再換算。租車按已訂嘅 JSTYLE × SUZUKI 費用計，4 人攤分一部車。現場加購 ETC、HEP、汽油、富良野課程／纜券／租借、酒店同旅遊保險未列入。</p>
+<p>而家列出嘅每人小計係大倉山套票、尼克斯海洋公園門票同租車，約 <b>HK$1,496</b>；國泰機票價錢未提供、未列入。</p>
+<div class="tw"><table><thead><tr><th>項目</th><th>說明</th><th>每人</th></tr></thead><tbody><tr><td>國泰航空來回（CX584／CX587）</td><td>價錢未提供</td><td class="n">待補</td></tr><tr><td>大倉山跳台套票</td><td>官方套票（觀景纜車來回＋札幌奧運博物館），高中生以上 ¥1,370（分開買通常合共 ¥1,670；約 HK$67／人）。普通車免費泊車 113 個位，比賽或活動日可能暫停</td><td class="n">67</td></tr><tr><td>登別尼克斯海洋公園門票</td><td>官方定價，含稅；中學生以上 ¥3,200（約 HK$157／人）。停車場 ¥500／架，以一部車計，唔係每人分帳</td><td class="n">157</td></tr><tr><td>租車（JSTYLE × SUZUKI）</td><td>HWB 等級 7 人座油電車，1/17 17:30 取車至 1/24 17:00 還車，7 日。4 人攤分一部車 ¥103,600，每人 ¥25,900，約 HK$1,272／人。已包消費稅、豪華安心險同 NOC；未計現場加購 ETC、HEP、油費同泊車</td><td class="n">1,272</td></tr><tr class="tot"><td>已列項目合計／每人</td><td>大倉山套票約 HK$67＋尼克斯海洋公園門票約 HK$157＋租車約 HK$1,272；國泰機票價錢未提供、未列入。酒店、現場加購 ETC／HEP、汽油、富良野課程／纜券／租借同旅遊保險未列入；停車場 ¥500／架另計</td><td class="n">≈ HK$1,496</td></tr></tbody></table></div>
+
+<div class="phgap"><b>相片缺口：</b>以下景點暫時搵唔到「冬季＋拍攝日期 2022 年起」」而且有可靠拍攝日期嘅可重用相片：大倉山跳台 2022 年起冬相、尼克斯海洋公園 2022 年起冬相、富良野雪場 2022 年起冬相。唔會用舊相或非冬季相頂替。</div>
+</section>
+</main>
+</div>
+
 <div class="modepanel" id="mode-timetable" role="tabpanel" aria-labelledby="tab-timetable" hidden>
 <main>
 <section id="timetable">
@@ -393,10 +398,10 @@ swipe(w,function(d){var cur=all.filter(function(x){return x.getAttribute('aria-s
   var tabs=[].slice.call(modes.querySelectorAll('[role=tab]'));
   function showMode(id, push){
     tabs.forEach(function(t){var on=t.getAttribute('aria-controls')===id;t.setAttribute('aria-selected',on?'true':'false');t.tabIndex=on?0:-1;var p=document.getElementById(t.getAttribute('aria-controls')); if(p) p.hidden=!on;});
-    if(push){ try{ history.replaceState(null,'', id==='mode-timetable' ? '#timetable' : '#overview'); }catch(e){} }
+    if(push){ try{ history.replaceState(null,'', id==='mode-timetable' ? '#timetable' : id==='mode-budget' ? '#budget' : '#overview'); }catch(e){} }
   }
   tabs.forEach(function(t){t.addEventListener('click',function(){showMode(t.getAttribute('aria-controls'),true)});});
-  function fromHash(){var h=(location.hash||'').replace(/^#/, ''); if(h==='timetable' || h.indexOf('tt-')===0) showMode('mode-timetable', false); else showMode('mode-overview', false);
+  function fromHash(){var h=(location.hash||'').replace(/^#/, ''); if(h==='timetable' || h.indexOf('tt-')===0) showMode('mode-timetable', false); else if(h==='budget') showMode('mode-budget', false); else showMode('mode-overview', false);
     if(h.indexOf('tt-')===0){var btn=document.querySelector('.rtabs [aria-controls="'+h+'"]'); if(btn) btn.click();}}
   window.addEventListener('hashchange', fromHash); fromHash();
   swipe(modes, function(d){var cur=tabs.filter(function(x){return x.getAttribute('aria-selected')==='true'})[0],i=tabs.indexOf(cur); if(tabs.length<2)return; tabs[(i+d+tabs.length)%tabs.length].click();});
